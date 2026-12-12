@@ -113,15 +113,15 @@ Reference documents for decision architecture practice:
 - **four-layer-decision-engineering** — Dashboard Craft > Decision Context > Decision Intent > Decision Infrastructure
 - **cognitive-extensions-taxonomy** — Maps cognitive modes to decision session types
 
-## ThinkHaven vs. the Method Kit
+## The retired ThinkHaven app and this Method Kit
 
-| Use this repo when... | Use ThinkHaven when... |
-|-----------------------|------------------------|
-| You want a transparent method you can inspect, fork, and run manually. | You want a guided session that adapts to your answers. |
-| You are testing whether a prompt or playbook helps your thinking. | You want memory, artifacts, and board-style pressure over time. |
-| You want to bring the method into your own AI workspace. | You need a decision you can defend and share. |
+The ThinkHaven app was the hosted execution layer for this method before it was retired in November 2026. It provided guided sessions, memory, artifacts, and board-style pressure-testing; the public method lives on here.
 
-ThinkHaven is the hosted execution layer. This repo is the open method.
+| Start here when... | Use... |
+|--------------------|-------|
+| You want a transparent method you can inspect, fork, and run manually. | Follow the [Quickstart](#quickstart). |
+| You want to pressure-test one B2B idea, angle, or offer. | Run [`b2b-idea-vetting`](skills/b2b-idea-vetting/SKILL.md), the 20-minute concrete method. |
+| You want to bring the full method into your own AI workspace. | Run [`/decide`](commands/decide.md) or copy the files you need. |
 
 ## The thesis
 
